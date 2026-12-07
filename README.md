@@ -1,5 +1,5 @@
 <div id="header" align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHk5ZXIzaHR3YjNyMzhtbXA0Z3MyMHRoM2Z1dXg3bjFnamZ4YXZqeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif" width="400"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWQ5YTA5NXNubnAzcTZzcWU3ZW1qMGFhbmVuMmJzYm1rZXg1Z3h6dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HUZg0XriVSvtNGdd2h/giphy.gif" width="400"/>
 </div>
 
 <div style="width: 100%; text-align: center;">
@@ -11,27 +11,27 @@
 ### Languages and tools :
 <p>
 
-[![HTML](https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=white&labelColor=8daa96)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css3&logoColor=white&labelColor=8daa96)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![SCSS](https://img.shields.io/badge/SCSS-0D1117?style=for-the-badge&logo=sass&logoColor=white&labelColor=8daa96)](https://sass-lang.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=white&labelColor=8daa96)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=white&labelColor=8daa96)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white&labelColor=8daa96)](https://reactjs.org/)
-[![Redux](https://img.shields.io/badge/Redux-0D1117?style=for-the-badge&logo=redux&logoColor=white&labelColor=8daa96)](https://redux.js.org/)
-[![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=white&labelColor=8daa96)](https://firebase.google.com/)
-[![Axios](https://img.shields.io/badge/Axios-0D1117?style=for-the-badge&logo=axios&logoColor=white&labelColor=8daa96)](https://axios-http.com/)
-[![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=white&labelColor=8daa96)](https://git-scm.com/)
-[![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=white&labelColor=8daa96)](https://www.postman.com/)
-[![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=white&labelColor=8daa96)](https://vitejs.dev/)
-[![GSAP](https://img.shields.io/badge/GSAP-0D1117?style=for-the-badge&logo=greensock&logoColor=white&labelColor=8daa96)](https://greensock.com/gsap/)
-[![Material UI](https://img.shields.io/badge/Material%20UI-0D1117?style=for-the-badge&logo=mui&logoColor=white&labelColor=8daa96)](https://mui.com/)
-[![NPM](https://img.shields.io/badge/NPM-0D1117?style=for-the-badge&logo=npm&logoColor=white&labelColor=8daa96)](https://www.npmjs.com/)
-[![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=white&labelColor=8daa96)](https://www.figma.com/)
-[![Photoshop](https://img.shields.io/badge/Photoshop-0D1117?style=for-the-badge&logo=adobephotoshop&logoColor=white&labelColor=8daa96)](https://www.adobe.com/products/photoshop.html)
-[![WordPress](https://img.shields.io/badge/WordPress-0D1117?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=8daa96)](https://wordpress.org/)
-[![Netlify](https://img.shields.io/badge/Netlify-0D1117?style=for-the-badge&logo=netlify&logoColor=white&labelColor=8daa96)](https://www.netlify.com/)
-[![Swagger](https://img.shields.io/badge/Swagger-0D1117?style=for-the-badge&logo=swagger&logoColor=white&labelColor=8daa96)](https://swagger.io/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=8daa96)](https://tailwindcss.com/)
+[![HTML](https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=white&labelColor=224d34)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css3&logoColor=white&labelColor=224d34)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![SCSS](https://img.shields.io/badge/SCSS-0D1117?style=for-the-badge&logo=sass&logoColor=white&labelColor=224d34)](https://sass-lang.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=white&labelColor=224d34)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=white&labelColor=224d34)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white&labelColor=224d34)](https://reactjs.org/)
+[![Redux](https://img.shields.io/badge/Redux-0D1117?style=for-the-badge&logo=redux&logoColor=white&labelColor=224d34)](https://redux.js.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=white&labelColor=224d34)](https://firebase.google.com/)
+[![Axios](https://img.shields.io/badge/Axios-0D1117?style=for-the-badge&logo=axios&logoColor=white&labelColor=224d34)](https://axios-http.com/)
+[![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=white&labelColor=224d34)](https://git-scm.com/)
+[![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=white&labelColor=224d34)](https://www.postman.com/)
+[![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=white&labelColor=224d34)](https://vitejs.dev/)
+[![GSAP](https://img.shields.io/badge/GSAP-0D1117?style=for-the-badge&logo=greensock&logoColor=white&labelColor=224d34)](https://greensock.com/gsap/)
+[![Material UI](https://img.shields.io/badge/Material%20UI-0D1117?style=for-the-badge&logo=mui&logoColor=white&labelColor=224d34)](https://mui.com/)
+[![NPM](https://img.shields.io/badge/NPM-0D1117?style=for-the-badge&logo=npm&logoColor=white&labelColor=224d34)](https://www.npmjs.com/)
+[![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=white&labelColor=224d34)](https://www.figma.com/)
+[![Photoshop](https://img.shields.io/badge/Photoshop-0D1117?style=for-the-badge&logo=adobephotoshop&logoColor=white&labelColor=224d34)](https://www.adobe.com/products/photoshop.html)
+[![WordPress](https://img.shields.io/badge/WordPress-0D1117?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=224d34)](https://wordpress.org/)
+[![Netlify](https://img.shields.io/badge/Netlify-0D1117?style=for-the-badge&logo=netlify&logoColor=white&labelColor=224d34)](https://www.netlify.com/)
+[![Swagger](https://img.shields.io/badge/Swagger-0D1117?style=for-the-badge&logo=swagger&logoColor=white&labelColor=224d34)](https://swagger.io/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=224d34)](https://tailwindcss.com/)
 
 </p>
 
@@ -58,4 +58,4 @@
 
 
 ### My stats:
-<img src="https://komarev.com/ghpvc/?username=Enddless&style=flat-square&color=blue" alt=""/>
+<img src="https://komarev.com/ghpvc/?username=Enddless&style=flat-square&color=224d34" alt=""/>
